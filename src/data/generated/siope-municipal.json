@@ -1,20 +1,20 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T08:17:25+00:00",
+  "generatedAt": "2026-12-19T14:28:15+00:00",
   "scope": "municipalities",
   "year": 2026,
   "latestMonth": 12,
   "latestMonthLabel": "Dicembre",
-  "totalPaid": 106007809440.63,
+  "totalPaid": 110101521536.15,
   "populationCovered": 58939649,
-  "nationalPerCapita": 1798.58,
+  "nationalPerCapita": 1868.04,
   "coverage": {
     "activeSiopeMunicipalities": 7900,
     "matchedToIpaRegion": 7893,
     "withMovements": 7893,
     "unmatchedToIpaRegion": 7,
-    "movementRows": 9017305,
-    "includedMovementRows": 7194610,
+    "movementRows": 9028522,
+    "includedMovementRows": 7202723,
     "malformedRows": 0
   },
   "monthly": [
@@ -27,209 +27,209 @@
     {
       "month": 2,
       "label": "Febbraio",
-      "flow": 8428655853.51,
-      "cumulative": 15881739414.25
+      "flow": 8428657937.72,
+      "cumulative": 15881741498.46
     },
     {
       "month": 3,
       "label": "Marzo",
-      "flow": 9684115995.65,
-      "cumulative": 25565855409.9
+      "flow": 9683902698.86,
+      "cumulative": 25565644197.32
     },
     {
       "month": 4,
       "label": "Aprile",
-      "flow": 9884646126.98,
-      "cumulative": 35450501536.88
+      "flow": 9885448138.93,
+      "cumulative": 35451092336.25
     },
     {
       "month": 5,
       "label": "Maggio",
-      "flow": 9601146961.57,
-      "cumulative": 45051648498.45
+      "flow": 9601146724.68,
+      "cumulative": 45052239060.93
     },
     {
       "month": 6,
       "label": "Giugno",
-      "flow": 11426148543.43,
-      "cumulative": 56477797041.88
+      "flow": 11425893422.48,
+      "cumulative": 56478132483.41
     },
     {
       "month": 7,
       "label": "Luglio",
-      "flow": 11070667781.32,
-      "cumulative": 67548464823.2
+      "flow": 11070185619.08,
+      "cumulative": 67548318102.49
     },
     {
       "month": 8,
       "label": "Agosto",
-      "flow": 8723204994.48,
-      "cumulative": 76271669817.68
+      "flow": 8723063916.84,
+      "cumulative": 76271382019.33
     },
     {
       "month": 9,
       "label": "Settembre",
-      "flow": 8365115352.79,
-      "cumulative": 84636785170.47
+      "flow": 8364239874.72,
+      "cumulative": 84635621894.05
     },
     {
       "month": 10,
       "label": "Ottobre",
-      "flow": 9005361411.35,
-      "cumulative": 93642146581.82
+      "flow": 9004264787.67,
+      "cumulative": 93639886681.72
     },
     {
       "month": 11,
       "label": "Novembre",
-      "flow": 9971470969.16,
-      "cumulative": 103613617550.98
+      "flow": 9967583566.69,
+      "cumulative": 103607470248.41
     },
     {
       "month": 12,
       "label": "Dicembre",
-      "flow": 2394191889.65,
-      "cumulative": 106007809440.63
+      "flow": 6494051287.74,
+      "cumulative": 110101521536.15
     }
   ],
   "regions": [
     {
       "region": "Lombardia",
-      "value": 15679051497.36,
+      "value": 16302236292.25,
       "population": 10011929,
-      "perCapita": 1566.04,
+      "perCapita": 1628.28,
       "municipalities": 1501
     },
     {
       "region": "Lazio",
-      "value": 11990621912.07,
+      "value": 12346499495.81,
       "population": 5714745,
-      "perCapita": 2098.19,
+      "perCapita": 2160.46,
       "municipalities": 378
     },
     {
       "region": "Campania",
-      "value": 8972177420.85,
+      "value": 9454679427.61,
       "population": 5576133,
-      "perCapita": 1609.03,
+      "perCapita": 1695.56,
       "municipalities": 549
     },
     {
       "region": "Sicilia",
-      "value": 8767544685.99,
+      "value": 9120017419.67,
       "population": 4797359,
-      "perCapita": 1827.58,
+      "perCapita": 1901.05,
       "municipalities": 391
     },
     {
       "region": "Emilia-Romagna",
-      "value": 7350524467.32,
+      "value": 7596297343.1,
       "population": 4451938,
-      "perCapita": 1651.08,
+      "perCapita": 1706.29,
       "municipalities": 330
     },
     {
       "region": "Veneto",
-      "value": 7275301279.48,
+      "value": 7510034034.53,
       "population": 4846305,
-      "perCapita": 1501.21,
+      "perCapita": 1549.64,
       "municipalities": 559
     },
     {
       "region": "Toscana",
-      "value": 6658310861.16,
+      "value": 6945161105.08,
       "population": 3660530,
-      "perCapita": 1818.95,
+      "perCapita": 1897.31,
       "municipalities": 273
     },
     {
       "region": "Piemonte",
-      "value": 6438173190.35,
+      "value": 6676604027.38,
       "population": 4251355,
-      "perCapita": 1514.38,
+      "perCapita": 1570.46,
       "municipalities": 1180
     },
     {
       "region": "Puglia",
-      "value": 6152517842.16,
+      "value": 6361508227.45,
       "population": 3890661,
-      "perCapita": 1581.36,
+      "perCapita": 1635.07,
       "municipalities": 257
     },
     {
       "region": "Calabria",
-      "value": 4479387067.87,
+      "value": 4675821413.54,
       "population": 1838568,
-      "perCapita": 2436.35,
+      "perCapita": 2543.19,
       "municipalities": 404
     },
     {
       "region": "Sardegna",
-      "value": 3522631632.62,
+      "value": 3664467039.43,
       "population": 1568211,
-      "perCapita": 2246.27,
+      "perCapita": 2336.72,
       "municipalities": 377
     },
     {
       "region": "Liguria",
-      "value": 3301644351.69,
+      "value": 3384969411.22,
       "population": 1509140,
-      "perCapita": 2187.77,
+      "perCapita": 2242.98,
       "municipalities": 234
     },
     {
       "region": "Trentino-Alto Adige/Südtirol",
-      "value": 3205953781.45,
+      "value": 3316213781.6,
       "population": 1077440,
-      "perCapita": 2975.53,
+      "perCapita": 3077.86,
       "municipalities": 282
     },
     {
       "region": "Marche",
-      "value": 3158848511.93,
+      "value": 3269705220.68,
       "population": 1482746,
-      "perCapita": 2130.4,
+      "perCapita": 2205.17,
       "municipalities": 225
     },
     {
       "region": "Abruzzo",
-      "value": 2914501519.57,
+      "value": 3030754460.46,
       "population": 1269571,
-      "perCapita": 2295.66,
+      "perCapita": 2387.23,
       "municipalities": 305
     },
     {
       "region": "Friuli-Venezia Giulia",
-      "value": 2657955596.64,
+      "value": 2814163308.41,
       "population": 1194616,
-      "perCapita": 2224.95,
+      "perCapita": 2355.71,
       "municipalities": 215
     },
     {
       "region": "Umbria",
-      "value": 1437307815.07,
+      "value": 1484969047.22,
       "population": 853068,
-      "perCapita": 1684.87,
+      "perCapita": 1740.74,
       "municipalities": 92
     },
     {
       "region": "Basilicata",
-      "value": 1022698142.36,
+      "value": 1083496133.45,
       "population": 533233,
-      "perCapita": 1917.92,
+      "perCapita": 2031.94,
       "municipalities": 131
     },
     {
       "region": "Molise",
-      "value": 606175296.67,
+      "value": 631249087.73,
       "population": 289224,
-      "perCapita": 2095.87,
+      "perCapita": 2182.56,
       "municipalities": 136
     },
     {
       "region": "Valle d'Aosta/Vallée d'Aoste",
-      "value": 416482568.02,
+      "value": 432675259.53,
       "population": 122877,
-      "perCapita": 3389.43,
+      "perCapita": 3521.21,
       "municipalities": 74
     }
   ],
@@ -237,37 +237,37 @@
     {
       "code": "1",
       "label": "Spese correnti",
-      "value": 59332612579.17
+      "value": 61539451613.46
     },
     {
       "code": "2",
       "label": "Spese in conto capitale",
-      "value": 24955656389.64
+      "value": 25901685858.81
     },
     {
       "code": "7",
       "label": "Uscite per conto terzi e partite di giro",
-      "value": 14679428145.48
+      "value": 15443775746.21
     },
     {
       "code": "5",
       "label": "Chiusura anticipazioni da tesoriere/cassiere",
-      "value": 2472771268.75
+      "value": 2531994220.24
     },
     {
       "code": "4",
       "label": "Rimborso prestiti",
-      "value": 1894062422.54
+      "value": 1929353898.99
     },
     {
       "code": "0",
       "label": "Pagamenti da regolarizzare",
-      "value": 1662925584.79
+      "value": 1719979869.53
     },
     {
       "code": "3",
       "label": "Spese per incremento di attività finanziarie",
-      "value": 1010353050.26
+      "value": 1035280328.91
     }
   ],
   "topMunicipalities": [
@@ -276,800 +276,800 @@
       "region": "Lazio",
       "codiceFiscale": "02438750586",
       "population": 2751747,
-      "value": 7260064395.39,
-      "perCapita": 2638.35
+      "value": 7423266579.95,
+      "perCapita": 2697.66
     },
     {
       "name": "COMUNE DI MILANO",
       "region": "Lombardia",
       "codiceFiscale": "01199250158",
       "population": 1371499,
-      "value": 4280728749.78,
-      "perCapita": 3121.2
+      "value": 4436641666.92,
+      "perCapita": 3234.89
     },
     {
       "name": "COMUNE DI NAPOLI",
       "region": "Campania",
       "codiceFiscale": "80014890638",
       "population": 913704,
-      "value": 1796487989.24,
-      "perCapita": 1966.16
+      "value": 1990059939.38,
+      "perCapita": 2178.01
     },
     {
       "name": "COMUNE DI TORINO",
       "region": "Piemonte",
       "codiceFiscale": "00514490010",
       "population": 851199,
-      "value": 1603589897.73,
-      "perCapita": 1883.92
+      "value": 1661586812.24,
+      "perCapita": 1952.05
     },
     {
       "name": "COMUNE DI GENOVA",
       "region": "Liguria",
       "codiceFiscale": "00856930102",
       "population": 562422,
-      "value": 1310919135.38,
-      "perCapita": 2330.85
-    },
-    {
-      "name": "COMUNE DI VENEZIA",
-      "region": "Veneto",
-      "codiceFiscale": "00339370272",
-      "population": 250290,
-      "value": 1165870376.96,
-      "perCapita": 4658.08
+      "value": 1321794686.33,
+      "perCapita": 2350.18
     },
     {
       "name": "COMUNE DI BOLOGNA",
       "region": "Emilia-Romagna",
       "codiceFiscale": "01232710374",
       "population": 390098,
-      "value": 1157765711.95,
-      "perCapita": 2967.88
+      "value": 1187358075.66,
+      "perCapita": 3043.74
+    },
+    {
+      "name": "COMUNE DI VENEZIA",
+      "region": "Veneto",
+      "codiceFiscale": "00339370272",
+      "population": 250290,
+      "value": 1182386253.67,
+      "perCapita": 4724.07
     },
     {
       "name": "COMUNE DI FIRENZE",
       "region": "Toscana",
       "codiceFiscale": "01307110484",
       "population": 362613,
-      "value": 1090224770.7,
-      "perCapita": 3006.58
+      "value": 1143872030.27,
+      "perCapita": 3154.53
     },
     {
       "name": "COMUNE DI PALERMO",
       "region": "Sicilia",
       "codiceFiscale": "80016350821",
       "population": 630427,
-      "value": 838035408.8,
-      "perCapita": 1329.31
+      "value": 885843756.17,
+      "perCapita": 1405.15
     },
     {
       "name": "COMUNE DI MESSINA",
       "region": "Sicilia",
       "codiceFiscale": "00080270838",
       "population": 217959,
-      "value": 783244616.97,
-      "perCapita": 3593.54
+      "value": 801449493.34,
+      "perCapita": 3677.07
     },
     {
       "name": "COMUNE DI VERONA",
       "region": "Veneto",
       "codiceFiscale": "00215150236",
       "population": 255298,
-      "value": 738522917.02,
-      "perCapita": 2892.79
+      "value": 753617702.36,
+      "perCapita": 2951.91
     },
     {
       "name": "COMUNE DI BARI",
       "region": "Puglia",
       "codiceFiscale": "80015010723",
       "population": 316226,
-      "value": 683398214.47,
-      "perCapita": 2161.11
+      "value": 701167623.32,
+      "perCapita": 2217.3
     },
     {
       "name": "COMUNE DI CATANIA",
       "region": "Sicilia",
       "codiceFiscale": "00137020871",
       "population": 298680,
-      "value": 566442665.61,
-      "perCapita": 1896.49
+      "value": 590949624.56,
+      "perCapita": 1978.54
     },
     {
       "name": "COMUNE DI TARANTO",
       "region": "Puglia",
       "codiceFiscale": "80008750731",
       "population": 187025,
-      "value": 548932312.31,
-      "perCapita": 2935.07
+      "value": 563185631.22,
+      "perCapita": 3011.29
     },
     {
       "name": "COMUNE DI PADOVA",
       "region": "Veneto",
       "codiceFiscale": "00644060287",
       "population": 207502,
-      "value": 517161594.87,
-      "perCapita": 2492.32
+      "value": 529539011.98,
+      "perCapita": 2551.97
     },
     {
       "name": "COMUNE DI BRESCIA",
       "region": "Lombardia",
       "codiceFiscale": "00761890177",
       "population": 198259,
-      "value": 488265116.69,
-      "perCapita": 2462.76
+      "value": 509022341.3,
+      "perCapita": 2567.46
     },
     {
       "name": "COMUNE DI TRIESTE",
       "region": "Friuli-Venezia Giulia",
       "codiceFiscale": "00210240321",
       "population": 198843,
-      "value": 438868848.06,
-      "perCapita": 2207.11
+      "value": 447425322.9,
+      "perCapita": 2250.14
     },
     {
       "name": "COMUNE DI BOLZANO",
       "region": "Trentino-Alto Adige/Südtirol",
       "codiceFiscale": "00389240219",
       "population": 106357,
-      "value": 395100230.71,
-      "perCapita": 3714.85
+      "value": 402404898.06,
+      "perCapita": 3783.53
     },
     {
       "name": "COMUNE DI L'AQUILA",
       "region": "Abruzzo",
       "codiceFiscale": "80002270660",
       "population": 69717,
-      "value": 388208736.94,
-      "perCapita": 5568.35
+      "value": 393640517.52,
+      "perCapita": 5646.26
     },
     {
       "name": "COMUNE DI CAGLIARI",
       "region": "Sardegna",
       "codiceFiscale": "00147990923",
       "population": 147411,
-      "value": 349138192.24,
-      "perCapita": 2368.47
+      "value": 356857963.6,
+      "perCapita": 2420.84
     },
     {
       "name": "COMUNE DI RIMINI",
       "region": "Emilia-Romagna",
       "codiceFiscale": "00304260409",
       "population": 150046,
-      "value": 324302951.15,
-      "perCapita": 2161.36
+      "value": 331153829.25,
+      "perCapita": 2207.02
     },
     {
       "name": "COMUNE DI PARMA",
       "region": "Emilia-Romagna",
       "codiceFiscale": "00162210348",
       "population": 198121,
-      "value": 315882891.02,
-      "perCapita": 1594.39
-    },
-    {
-      "name": "COMUNE DI MODENA",
-      "region": "Emilia-Romagna",
-      "codiceFiscale": "00221940364",
-      "population": 184597,
-      "value": 305305010.75,
-      "perCapita": 1653.9
-    },
-    {
-      "name": "COMUNE DI ANCONA",
-      "region": "Marche",
-      "codiceFiscale": "00351040423",
-      "population": 99377,
-      "value": 297571041.25,
-      "perCapita": 2994.37
+      "value": 328638771.12,
+      "perCapita": 1658.78
     },
     {
       "name": "COMUNE DI BERGAMO",
       "region": "Lombardia",
       "codiceFiscale": "80034840167",
       "population": 120157,
-      "value": 292996426.2,
-      "perCapita": 2438.45
+      "value": 317019379.97,
+      "perCapita": 2638.38
+    },
+    {
+      "name": "COMUNE DI MODENA",
+      "region": "Emilia-Romagna",
+      "codiceFiscale": "00221940364",
+      "population": 184597,
+      "value": 310441656.9,
+      "perCapita": 1681.73
+    },
+    {
+      "name": "COMUNE DI ANCONA",
+      "region": "Marche",
+      "codiceFiscale": "00351040423",
+      "population": 99377,
+      "value": 306373761.17,
+      "perCapita": 3082.94
     },
     {
       "name": "COMUNE DI TRENTO",
       "region": "Trentino-Alto Adige/Südtirol",
       "codiceFiscale": "00355870221",
       "population": 118504,
-      "value": 284640463.1,
-      "perCapita": 2401.95
+      "value": 292239741.45,
+      "perCapita": 2466.07
     },
     {
       "name": "COMUNE DI PERUGIA",
       "region": "Umbria",
       "codiceFiscale": "00163570542",
       "population": 162099,
-      "value": 273445612.58,
-      "perCapita": 1686.9
-    },
-    {
-      "name": "COMUNE DI LIVORNO",
-      "region": "Toscana",
-      "codiceFiscale": "00104330493",
-      "population": 153418,
-      "value": 262060107.11,
-      "perCapita": 1708.14
-    },
-    {
-      "name": "COMUNE DI PRATO",
-      "region": "Toscana",
-      "codiceFiscale": "84006890481",
-      "population": 197088,
-      "value": 261769155.58,
-      "perCapita": 1328.18
+      "value": 277027676.96,
+      "perCapita": 1709.0
     },
     {
       "name": "COMUNE DI REGGIO DI CALABRIA",
       "region": "Calabria",
       "codiceFiscale": "00136380805",
       "population": 169679,
-      "value": 257698596.36,
-      "perCapita": 1518.74
+      "value": 276003487.97,
+      "perCapita": 1626.62
     },
     {
-      "name": "COMUNE DI CORIGLIANO-ROSSANO",
-      "region": "Calabria",
-      "codiceFiscale": "03557570789",
-      "population": 74268,
-      "value": 257577341.41,
-      "perCapita": 3468.21
+      "name": "COMUNE DI LIVORNO",
+      "region": "Toscana",
+      "codiceFiscale": "00104330493",
+      "population": 153418,
+      "value": 271881132.04,
+      "perCapita": 1772.16
     },
     {
-      "name": "COMUNE DI ALESSANDRIA",
-      "region": "Piemonte",
-      "codiceFiscale": "00429440068",
-      "population": 91854,
-      "value": 254336932.5,
-      "perCapita": 2768.93
+      "name": "COMUNE DI PRATO",
+      "region": "Toscana",
+      "codiceFiscale": "84006890481",
+      "population": 197088,
+      "value": 271002449.7,
+      "perCapita": 1375.03
     },
     {
       "name": "COMUNE DI REGGIO NELL'EMILIA",
       "region": "Emilia-Romagna",
       "codiceFiscale": "00145920351",
       "population": 171207,
-      "value": 253045264.9,
-      "perCapita": 1478.01
+      "value": 269223306.72,
+      "perCapita": 1572.5
+    },
+    {
+      "name": "COMUNE DI CORIGLIANO-ROSSANO",
+      "region": "Calabria",
+      "codiceFiscale": "03557570789",
+      "population": 74268,
+      "value": 262511534.28,
+      "perCapita": 3534.65
+    },
+    {
+      "name": "COMUNE DI ALESSANDRIA",
+      "region": "Piemonte",
+      "codiceFiscale": "00429440068",
+      "population": 91854,
+      "value": 260942147.03,
+      "perCapita": 2840.84
     },
     {
       "name": "COMUNE DI RAVENNA",
       "region": "Emilia-Romagna",
       "codiceFiscale": "00354730392",
       "population": 156304,
-      "value": 247520568.7,
-      "perCapita": 1583.58
+      "value": 257881281.98,
+      "perCapita": 1649.87
     },
     {
       "name": "COMUNE DI UDINE",
       "region": "Friuli-Venezia Giulia",
       "codiceFiscale": "00168650307",
       "population": 98304,
-      "value": 245178853.7,
-      "perCapita": 2494.09
+      "value": 257803843.14,
+      "perCapita": 2622.52
     },
     {
       "name": "COMUNE DI SALERNO",
       "region": "Campania",
       "codiceFiscale": "80000330656",
       "population": 126715,
-      "value": 243896552.05,
-      "perCapita": 1924.76
+      "value": 254592057.75,
+      "perCapita": 2009.17
     },
     {
       "name": "COMUNE DI FERRARA",
       "region": "Emilia-Romagna",
       "codiceFiscale": "00297110389",
       "population": 129391,
-      "value": 241123176.96,
-      "perCapita": 1863.52
+      "value": 248219119.49,
+      "perCapita": 1918.36
     },
     {
       "name": "COMUNE DI CATANZARO",
       "region": "Calabria",
       "codiceFiscale": "00129520797",
       "population": 84109,
-      "value": 236093857.72,
-      "perCapita": 2807.0
+      "value": 247223932.71,
+      "perCapita": 2939.33
     },
     {
       "name": "COMUNE DI SASSARI",
       "region": "Sardegna",
       "codiceFiscale": "00239740905",
       "population": 121085,
-      "value": 217446188.27,
-      "perCapita": 1795.81
+      "value": 224792139.83,
+      "perCapita": 1856.48
     },
     {
       "name": "COMUNE DI COSENZA",
       "region": "Calabria",
       "codiceFiscale": "00347720781",
       "population": 63701,
-      "value": 214622048.64,
-      "perCapita": 3369.21
+      "value": 221349076.25,
+      "perCapita": 3474.81
     },
     {
       "name": "COMUNE DI PISA",
       "region": "Toscana",
       "codiceFiscale": "00341620508",
       "population": 89117,
-      "value": 207681671.15,
-      "perCapita": 2330.44
+      "value": 215908603.28,
+      "perCapita": 2422.75
     },
     {
       "name": "COMUNE DI FIUMICINO",
       "region": "Lazio",
       "codiceFiscale": "97086740582",
       "population": 82481,
-      "value": 205418293.04,
-      "perCapita": 2490.49
-    },
-    {
-      "name": "COMUNE DI SIRACUSA",
-      "region": "Sicilia",
-      "codiceFiscale": "80001010893",
-      "population": 116247,
-      "value": 202915691.73,
-      "perCapita": 1745.56
-    },
-    {
-      "name": "COMUNE DI LECCE",
-      "region": "Puglia",
-      "codiceFiscale": "80008510754",
-      "population": 94250,
-      "value": 201732984.96,
-      "perCapita": 2140.4
-    },
-    {
-      "name": "COMUNE DI VICENZA",
-      "region": "Veneto",
-      "codiceFiscale": "00516890241",
-      "population": 110299,
-      "value": 199004723.86,
-      "perCapita": 1804.23
+      "value": 215474786.77,
+      "perCapita": 2612.42
     },
     {
       "name": "COMUNE DI MONZA",
       "region": "Lombardia",
       "codiceFiscale": "02030880153",
       "population": 122883,
-      "value": 198568446.06,
-      "perCapita": 1615.91
+      "value": 213388646.11,
+      "perCapita": 1736.52
+    },
+    {
+      "name": "COMUNE DI SIRACUSA",
+      "region": "Sicilia",
+      "codiceFiscale": "80001010893",
+      "population": 116247,
+      "value": 210477106.51,
+      "perCapita": 1810.6
+    },
+    {
+      "name": "COMUNE DI LECCE",
+      "region": "Puglia",
+      "codiceFiscale": "80008510754",
+      "population": 94250,
+      "value": 208620405.05,
+      "perCapita": 2213.48
+    },
+    {
+      "name": "COMUNE DI VICENZA",
+      "region": "Veneto",
+      "codiceFiscale": "00516890241",
+      "population": 110299,
+      "value": 203796908.45,
+      "perCapita": 1847.68
     },
     {
       "name": "COMUNE DI FOGGIA",
       "region": "Puglia",
       "codiceFiscale": "00363460718",
       "population": 145652,
-      "value": 188437780.95,
-      "perCapita": 1293.75
+      "value": 190324210.87,
+      "perCapita": 1306.71
     },
     {
       "name": "COMUNE DI NOVARA",
       "region": "Piemonte",
       "codiceFiscale": "00125680033",
       "population": 102187,
-      "value": 181308588.23,
-      "perCapita": 1774.28
+      "value": 188830200.9,
+      "perCapita": 1847.89
     },
     {
       "name": "COMUNE DI PIACENZA",
       "region": "Emilia-Romagna",
       "codiceFiscale": "00229080338",
       "population": 102887,
-      "value": 176424570.0,
-      "perCapita": 1714.74
+      "value": 184324050.91,
+      "perCapita": 1791.52
     },
     {
       "name": "COMUNE DI PESCARA",
       "region": "Abruzzo",
       "codiceFiscale": "00124600685",
       "population": 118461,
-      "value": 175898682.56,
-      "perCapita": 1484.87
+      "value": 181924337.11,
+      "perCapita": 1535.73
     },
     {
       "name": "COMUNE DI RICCIONE",
       "region": "Emilia-Romagna",
       "codiceFiscale": "00324360403",
       "population": 34465,
-      "value": 175035868.04,
-      "perCapita": 5078.66
-    },
-    {
-      "name": "COMUNE DI LA SPEZIA",
-      "region": "Liguria",
-      "codiceFiscale": "00211160114",
-      "population": 92696,
-      "value": 170767773.58,
-      "perCapita": 1842.23
+      "value": 177268228.73,
+      "perCapita": 5143.43
     },
     {
       "name": "COMUNE DI FORLI'",
       "region": "Emilia-Romagna",
       "codiceFiscale": "00606620409",
       "population": 117050,
-      "value": 170028057.5,
-      "perCapita": 1452.61
+      "value": 174970732.72,
+      "perCapita": 1494.84
+    },
+    {
+      "name": "COMUNE DI LA SPEZIA",
+      "region": "Liguria",
+      "codiceFiscale": "00211160114",
+      "population": 92696,
+      "value": 174497372.65,
+      "perCapita": 1882.47
     },
     {
       "name": "COMUNE DI PESARO",
       "region": "Marche",
       "codiceFiscale": "00272430414",
       "population": 95392,
-      "value": 169568817.06,
-      "perCapita": 1777.6
+      "value": 174017993.16,
+      "perCapita": 1824.24
     },
     {
       "name": "COMUNE DI LATINA",
       "region": "Lazio",
       "codiceFiscale": "00097020598",
       "population": 127859,
-      "value": 164071706.04,
-      "perCapita": 1283.22
-    },
-    {
-      "name": "COMUNE DI MACERATA",
-      "region": "Marche",
-      "codiceFiscale": "80001650433",
-      "population": 40538,
-      "value": 159335004.28,
-      "perCapita": 3930.51
+      "value": 168672596.22,
+      "perCapita": 1319.21
     },
     {
       "name": "COMUNE DI ASCOLI PICENO",
       "region": "Marche",
       "codiceFiscale": "00229010442",
       "population": 45448,
-      "value": 158406337.49,
-      "perCapita": 3485.44
+      "value": 164437143.89,
+      "perCapita": 3618.14
+    },
+    {
+      "name": "COMUNE DI MACERATA",
+      "region": "Marche",
+      "codiceFiscale": "80001650433",
+      "population": 40538,
+      "value": 163987696.24,
+      "perCapita": 4045.28
     },
     {
       "name": "COMUNE DI POZZUOLI",
       "region": "Campania",
       "codiceFiscale": "00508900636",
       "population": 76255,
-      "value": 156186445.64,
-      "perCapita": 2048.21
-    },
-    {
-      "name": "COMUNE DI LECCO",
-      "region": "Lombardia",
-      "codiceFiscale": "00623530136",
-      "population": 47125,
-      "value": 144529546.23,
-      "perCapita": 3066.94
-    },
-    {
-      "name": "COMUNE DI TERNI",
-      "region": "Umbria",
-      "codiceFiscale": "00175660554",
-      "population": 106436,
-      "value": 142970526.99,
-      "perCapita": 1343.25
+      "value": 159627756.06,
+      "perCapita": 2093.34
     },
     {
       "name": "COMUNE DI PORDENONE",
       "region": "Friuli-Venezia Giulia",
       "codiceFiscale": "80002150938",
       "population": 52147,
-      "value": 142908037.79,
-      "perCapita": 2740.48
+      "value": 152437087.62,
+      "perCapita": 2923.22
+    },
+    {
+      "name": "COMUNE DI LECCO",
+      "region": "Lombardia",
+      "codiceFiscale": "00623530136",
+      "population": 47125,
+      "value": 149776751.51,
+      "perCapita": 3178.29
     },
     {
       "name": "COMUNE DI BRINDISI",
       "region": "Puglia",
       "codiceFiscale": "80000250748",
       "population": 82298,
-      "value": 142781121.85,
-      "perCapita": 1734.93
+      "value": 149481115.37,
+      "perCapita": 1816.34
+    },
+    {
+      "name": "COMUNE DI TERNI",
+      "region": "Umbria",
+      "codiceFiscale": "00175660554",
+      "population": 106436,
+      "value": 147086616.15,
+      "perCapita": 1381.93
     },
     {
       "name": "COMUNE DI POMEZIA",
       "region": "Lazio",
       "codiceFiscale": "02298490588",
       "population": 64451,
-      "value": 142260989.24,
-      "perCapita": 2207.27
+      "value": 145507412.42,
+      "perCapita": 2257.64
     },
     {
       "name": "COMUNE DI LUCCA",
       "region": "Toscana",
       "codiceFiscale": "00378210462",
       "population": 89234,
-      "value": 141926036.35,
-      "perCapita": 1590.49
-    },
-    {
-      "name": "COMUNE DI PISTOIA",
-      "region": "Toscana",
-      "codiceFiscale": "00108690470",
-      "population": 89054,
-      "value": 137358225.32,
-      "perCapita": 1542.41
+      "value": 144187025.16,
+      "perCapita": 1615.83
     },
     {
       "name": "COMUNE DI TREVISO",
       "region": "Veneto",
       "codiceFiscale": "80007310263",
       "population": 85322,
-      "value": 136510903.07,
-      "perCapita": 1599.95
+      "value": 142929857.45,
+      "perCapita": 1675.18
     },
     {
       "name": "COMUNE DI GALLARATE",
       "region": "Lombardia",
       "codiceFiscale": "00560180127",
       "population": 52963,
-      "value": 135502685.64,
-      "perCapita": 2558.44
+      "value": 142022778.46,
+      "perCapita": 2681.55
+    },
+    {
+      "name": "COMUNE DI PISTOIA",
+      "region": "Toscana",
+      "codiceFiscale": "00108690470",
+      "population": 89054,
+      "value": 141396723.37,
+      "perCapita": 1587.76
     },
     {
       "name": "COMUNE DI SANREMO",
       "region": "Liguria",
       "codiceFiscale": "00253750087",
       "population": 52992,
-      "value": 134943390.81,
-      "perCapita": 2546.49
-    },
-    {
-      "name": "COMUNE DI CESENA",
-      "region": "Emilia-Romagna",
-      "codiceFiscale": "00143280402",
-      "population": 96066,
-      "value": 134344964.45,
-      "perCapita": 1398.47
+      "value": 140931537.55,
+      "perCapita": 2659.49
     },
     {
       "name": "COMUNE DI COMO",
       "region": "Lombardia",
       "codiceFiscale": "80005370137",
       "population": 83586,
-      "value": 133533337.96,
-      "perCapita": 1597.56
+      "value": 140589929.07,
+      "perCapita": 1681.98
     },
     {
-      "name": "COMUNE DI VARESE",
-      "region": "Lombardia",
-      "codiceFiscale": "00441340122",
-      "population": 78818,
-      "value": 132367059.5,
-      "perCapita": 1679.4
-    },
-    {
-      "name": "COMUNE DI FERMO",
-      "region": "Marche",
-      "codiceFiscale": "00334990447",
-      "population": 35842,
-      "value": 131232420.91,
-      "perCapita": 3661.41
-    },
-    {
-      "name": "COMUNE DI AREZZO",
-      "region": "Toscana",
-      "codiceFiscale": "00176820512",
-      "population": 96330,
-      "value": 130477282.79,
-      "perCapita": 1354.48
+      "name": "COMUNE DI CESENA",
+      "region": "Emilia-Romagna",
+      "codiceFiscale": "00143280402",
+      "population": 96066,
+      "value": 140150619.04,
+      "perCapita": 1458.9
     },
     {
       "name": "COMUNE DI OLBIA",
       "region": "Sardegna",
       "codiceFiscale": "91008330903",
       "population": 61481,
-      "value": 129540084.92,
-      "perCapita": 2106.99
+      "value": 136384985.62,
+      "perCapita": 2218.33
+    },
+    {
+      "name": "COMUNE DI VARESE",
+      "region": "Lombardia",
+      "codiceFiscale": "00441340122",
+      "population": 78818,
+      "value": 136354650.79,
+      "perCapita": 1729.99
     },
     {
       "name": "COMUNE DI GROSSETO",
       "region": "Toscana",
       "codiceFiscale": "00082520537",
       "population": 81482,
-      "value": 128071239.26,
-      "perCapita": 1571.77
+      "value": 135451807.53,
+      "perCapita": 1662.35
+    },
+    {
+      "name": "COMUNE DI AREZZO",
+      "region": "Toscana",
+      "codiceFiscale": "00176820512",
+      "population": 96330,
+      "value": 133719839.18,
+      "perCapita": 1388.14
+    },
+    {
+      "name": "COMUNE DI FERMO",
+      "region": "Marche",
+      "codiceFiscale": "00334990447",
+      "population": 35842,
+      "value": 133244843.11,
+      "perCapita": 3717.56
     },
     {
       "name": "COMUNE DI SIENA",
       "region": "Toscana",
       "codiceFiscale": "00050800523",
       "population": 52833,
-      "value": 126083810.5,
-      "perCapita": 2386.46
+      "value": 132155101.56,
+      "perCapita": 2501.37
     },
     {
       "name": "COMUNE DI MASSA",
       "region": "Toscana",
       "codiceFiscale": "00181760455",
       "population": 65992,
-      "value": 120911711.2,
-      "perCapita": 1832.22
-    },
-    {
-      "name": "COMUNE DI VIAREGGIO",
-      "region": "Toscana",
-      "codiceFiscale": "00274950468",
-      "population": 60755,
-      "value": 116579908.82,
-      "perCapita": 1918.85
+      "value": 124914484.26,
+      "perCapita": 1892.87
     },
     {
       "name": "COMUNE DI LAMEZIA TERME",
       "region": "Calabria",
       "codiceFiscale": "00301390795",
       "population": 67246,
-      "value": 115052762.12,
-      "perCapita": 1710.92
-    },
-    {
-      "name": "COMUNE DI MANTOVA",
-      "region": "Lombardia",
-      "codiceFiscale": "00189800204",
-      "population": 49044,
-      "value": 114792872.0,
-      "perCapita": 2340.61
+      "value": 124533214.24,
+      "perCapita": 1851.91
     },
     {
       "name": "COMUNE DI RAGUSA",
       "region": "Sicilia",
       "codiceFiscale": "00180270886",
       "population": 73736,
-      "value": 114297251.06,
-      "perCapita": 1550.09
+      "value": 122960459.44,
+      "perCapita": 1667.58
+    },
+    {
+      "name": "COMUNE DI VIAREGGIO",
+      "region": "Toscana",
+      "codiceFiscale": "00274950468",
+      "population": 60755,
+      "value": 120117564.82,
+      "perCapita": 1977.08
+    },
+    {
+      "name": "COMUNE DI MANTOVA",
+      "region": "Lombardia",
+      "codiceFiscale": "00189800204",
+      "population": 49044,
+      "value": 118598583.66,
+      "perCapita": 2418.21
     },
     {
       "name": "COMUNE DI ANDRIA",
       "region": "Puglia",
       "codiceFiscale": "81001210723",
       "population": 96941,
-      "value": 113630610.67,
-      "perCapita": 1172.16
-    },
-    {
-      "name": "COMUNE DI CREMONA",
-      "region": "Lombardia",
-      "codiceFiscale": "00297960197",
-      "population": 70675,
-      "value": 111658800.44,
-      "perCapita": 1579.89
-    },
-    {
-      "name": "COMUNE DI BENEVENTO",
-      "region": "Campania",
-      "codiceFiscale": "00074270620",
-      "population": 56048,
-      "value": 111564364.39,
-      "perCapita": 1990.51
-    },
-    {
-      "name": "COMUNE DI QUARTU SANT'ELENA",
-      "region": "Sardegna",
-      "codiceFiscale": "00288630924",
-      "population": 68509,
-      "value": 111560533.05,
-      "perCapita": 1628.41
-    },
-    {
-      "name": "COMUNE DI BAGHERIA",
-      "region": "Sicilia",
-      "codiceFiscale": "81000170829",
-      "population": 53010,
-      "value": 110724903.11,
-      "perCapita": 2088.76
+      "value": 116971639.56,
+      "perCapita": 1206.63
     },
     {
       "name": "COMUNE DI VITERBO",
       "region": "Lazio",
       "codiceFiscale": "80008850564",
       "population": 66188,
-      "value": 109049837.68,
-      "perCapita": 1647.58
+      "value": 115978882.59,
+      "perCapita": 1752.26
     },
     {
-      "name": "COMUNE DI PAVIA",
+      "name": "COMUNE DI CREMONA",
       "region": "Lombardia",
-      "codiceFiscale": "00296180185",
-      "population": 71297,
-      "value": 108756707.45,
-      "perCapita": 1525.4
+      "codiceFiscale": "00297960197",
+      "population": 70675,
+      "value": 114462288.27,
+      "perCapita": 1619.56
+    },
+    {
+      "name": "COMUNE DI BENEVENTO",
+      "region": "Campania",
+      "codiceFiscale": "00074270620",
+      "population": 56048,
+      "value": 114375915.71,
+      "perCapita": 2040.68
+    },
+    {
+      "name": "COMUNE DI QUARTU SANT'ELENA",
+      "region": "Sardegna",
+      "codiceFiscale": "00288630924",
+      "population": 68509,
+      "value": 114160828.73,
+      "perCapita": 1666.36
+    },
+    {
+      "name": "COMUNE DI BAGHERIA",
+      "region": "Sicilia",
+      "codiceFiscale": "81000170829",
+      "population": 53010,
+      "value": 113021621.84,
+      "perCapita": 2132.08
     },
     {
       "name": "COMUNE DI CUNEO",
       "region": "Piemonte",
       "codiceFiscale": "00480530047",
       "population": 55914,
-      "value": 108128982.31,
-      "perCapita": 1933.84
+      "value": 112653082.41,
+      "perCapita": 2014.76
     },
     {
       "name": "COMUNE DI SESTO SAN GIOVANNI",
       "region": "Lombardia",
       "codiceFiscale": "02253930156",
       "population": 78495,
-      "value": 108007174.77,
-      "perCapita": 1375.98
+      "value": 111637853.88,
+      "perCapita": 1422.23
     },
     {
-      "name": "COMUNE DI GIUGLIANO IN CAMPANIA",
-      "region": "Campania",
-      "codiceFiscale": "80049220637",
-      "population": 124209,
-      "value": 107755469.22,
-      "perCapita": 867.53
-    },
-    {
-      "name": "COMUNE DI MAZARA DEL VALLO",
-      "region": "Sicilia",
-      "codiceFiscale": "82001410818",
-      "population": 50029,
-      "value": 106731943.19,
-      "perCapita": 2133.4
-    },
-    {
-      "name": "COMUNE DI FANO",
-      "region": "Marche",
-      "codiceFiscale": "00127440410",
-      "population": 59992,
-      "value": 105662750.31,
-      "perCapita": 1761.28
-    },
-    {
-      "name": "COMUNE DI CARRARA",
-      "region": "Toscana",
-      "codiceFiscale": "00079450458",
-      "population": 59757,
-      "value": 105484623.65,
-      "perCapita": 1765.23
-    },
-    {
-      "name": "COMUNE DI CAMAIORE",
-      "region": "Toscana",
-      "codiceFiscale": "00190560466",
-      "population": 31864,
-      "value": 105272251.04,
-      "perCapita": 3303.8
-    },
-    {
-      "name": "COMUNE DI SANTA MARIA CAPUA VETERE",
-      "region": "Campania",
-      "codiceFiscale": "00136270618",
-      "population": 32122,
-      "value": 104819276.74,
-      "perCapita": 3263.16
+      "name": "COMUNE DI PAVIA",
+      "region": "Lombardia",
+      "codiceFiscale": "00296180185",
+      "population": 71297,
+      "value": 111126522.44,
+      "perCapita": 1558.64
     },
     {
       "name": "COMUNE DI MARSALA",
       "region": "Sicilia",
       "codiceFiscale": "00139550818",
       "population": 79835,
-      "value": 104461447.21,
-      "perCapita": 1308.47
+      "value": 109823243.3,
+      "perCapita": 1375.63
     },
     {
-      "name": "COMUNE DI ORISTANO",
-      "region": "Sardegna",
-      "codiceFiscale": "00052090958",
-      "population": 30287,
-      "value": 103658403.25,
-      "perCapita": 3422.54
+      "name": "COMUNE DI FANO",
+      "region": "Marche",
+      "codiceFiscale": "00127440410",
+      "population": 59992,
+      "value": 109394815.44,
+      "perCapita": 1823.49
     },
     {
-      "name": "COMUNE DI TRAPANI",
+      "name": "COMUNE DI GIUGLIANO IN CAMPANIA",
+      "region": "Campania",
+      "codiceFiscale": "80049220637",
+      "population": 124209,
+      "value": 109068836.48,
+      "perCapita": 878.11
+    },
+    {
+      "name": "COMUNE DI MAZARA DEL VALLO",
       "region": "Sicilia",
-      "codiceFiscale": "80003210814",
-      "population": 55229,
-      "value": 103466801.44,
-      "perCapita": 1873.41
+      "codiceFiscale": "82001410818",
+      "population": 50029,
+      "value": 109065581.27,
+      "perCapita": 2180.05
+    },
+    {
+      "name": "COMUNE DI CAMAIORE",
+      "region": "Toscana",
+      "codiceFiscale": "00190560466",
+      "population": 31864,
+      "value": 108895644.98,
+      "perCapita": 3417.51
+    },
+    {
+      "name": "COMUNE DI CARRARA",
+      "region": "Toscana",
+      "codiceFiscale": "00079450458",
+      "population": 59757,
+      "value": 108054930.66,
+      "perCapita": 1808.24
     },
     {
       "name": "COMUNE DI CROTONE",
       "region": "Calabria",
       "codiceFiscale": "81000250795",
       "population": 58478,
-      "value": 102007174.02,
-      "perCapita": 1744.37
+      "value": 107229819.31,
+      "perCapita": 1833.68
+    },
+    {
+      "name": "COMUNE DI SANTA MARIA CAPUA VETERE",
+      "region": "Campania",
+      "codiceFiscale": "00136270618",
+      "population": 32122,
+      "value": 106518944.56,
+      "perCapita": 3316.07
+    },
+    {
+      "name": "COMUNE DI ORISTANO",
+      "region": "Sardegna",
+      "codiceFiscale": "00052090958",
+      "population": 30287,
+      "value": 106071630.14,
+      "perCapita": 3502.22
+    },
+    {
+      "name": "COMUNE DI TRAPANI",
+      "region": "Sicilia",
+      "codiceFiscale": "80003210814",
+      "population": 55229,
+      "value": 105804674.19,
+      "perCapita": 1915.74
     }
   ],
   "source": {
@@ -1077,10 +1077,10 @@
     "siopeMovementsUrl": "https://www.siope.it/documenti/siope2/open/last/SIOPE_USCITE.2026.zip",
     "siopeRegistryUrl": "https://www.siope.it/documenti/siope2/open/last/SIOPE_ANAGRAFICHE.zip",
     "ipaUrl": "https://indicepa.gov.it/ipa-dati/dataset/502ff370-1b2c-4310-94c7-f39ceb7500e3/resource/3ed63523-ff9c-41f6-a6fe-980f3d9e501f/download/amministrazioni.txt",
-    "siopeMovementsLastModified": "Thu, 10 Dec 2026 20:22:44 GMT",
-    "siopeRegistryLastModified": "Thu, 10 Dec 2026 20:22:43 GMT",
+    "siopeMovementsLastModified": "Sat, 19 Dec 2026 09:45:11 GMT",
+    "siopeRegistryLastModified": "Sat, 19 Dec 2026 09:45:11 GMT",
     "ipaLastModified": "Sat, 19 Dec 2026 04:16:27 GMT",
-    "observedAt": "2026-12-19T08:17:25+00:00"
+    "observedAt": "2026-12-19T14:28:15+00:00"
   },
   "methodology": {
     "measure": "pagamenti di cassa SIOPE dei Comuni",
